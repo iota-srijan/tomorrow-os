@@ -1,0 +1,3 @@
+*.img
+*.o
+__pycache__/
